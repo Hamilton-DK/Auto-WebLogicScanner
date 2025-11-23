@@ -1,0 +1,26 @@
+# Auto-WebLogicScanner 配置文件示例
+# 复制此文件为 config.yaml 并填写实际配置
+
+# FOFA API 配置
+fofa:
+  email: "your_email@example.com"  # FOFA 邮箱
+  api_key: "your_api_key_here"  # FOFA API Key
+  search_syntax: 'app="Weblogic"'  # 搜索语法
+  size: 100  # 获取结果数量（最大10000）
+
+# 扫描配置
+scan:
+  threads: 20  # 并发线程数
+  timeout: 10  # 请求超时时间（秒）
+  ports: "7001,8080"  # 扫描端口，逗号分隔
+
+# CDN 检测配置
+cdn:
+  ip_threshold: 10  # IP 数量阈值，超过此值判定为 CDN
+  check_enabled: true  # 是否启用 CDN 检测
+
+# 日志配置
+log:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  file: "scanner.log"  # 日志文件路径
+

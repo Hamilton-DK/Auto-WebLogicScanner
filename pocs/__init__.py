@@ -1,0 +1,2 @@
+# POC plugins package
+
